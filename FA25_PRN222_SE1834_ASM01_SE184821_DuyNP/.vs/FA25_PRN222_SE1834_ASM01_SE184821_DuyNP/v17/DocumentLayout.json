@@ -1,0 +1,621 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.razors\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|solutionrelative:carboncreditmarketplace.razors\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44AC851F-14D0-42AE-97AF-AA27804C4C1C}|CarbonCreditMarketplace.Repositories.DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.repositories.duynp\\data\\fa25_prn222_se1834_g1_carboncreditmarketplacecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44AC851F-14D0-42AE-97AF-AA27804C4C1C}|CarbonCreditMarketplace.Repositories.DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP.csproj|solutionrelative:carboncreditmarketplace.repositories.duynp\\data\\fa25_prn222_se1834_g1_carboncreditmarketplacecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.razors\\pages\\authentication\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|solutionrelative:carboncreditmarketplace.razors\\pages\\authentication\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44AC851F-14D0-42AE-97AF-AA27804C4C1C}|CarbonCreditMarketplace.Repositories.DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.repositories.duynp\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44AC851F-14D0-42AE-97AF-AA27804C4C1C}|CarbonCreditMarketplace.Repositories.DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP.csproj|solutionrelative:carboncreditmarketplace.repositories.duynp\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{366EE9D5-917C-499C-8A36-83C71B47F42E}|CarbonCreditMarketplace.Services.DuyNP\\CarbonCreditMarketplace.Services.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.services.duynp\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{366EE9D5-917C-499C-8A36-83C71B47F42E}|CarbonCreditMarketplace.Services.DuyNP\\CarbonCreditMarketplace.Services.DuyNP.csproj|solutionrelative:carboncreditmarketplace.services.duynp\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.razors\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|solutionrelative:carboncreditmarketplace.razors\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44AC851F-14D0-42AE-97AF-AA27804C4C1C}|CarbonCreditMarketplace.Repositories.DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.repositories.duynp\\repositories\\projectduynprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44AC851F-14D0-42AE-97AF-AA27804C4C1C}|CarbonCreditMarketplace.Repositories.DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP.csproj|solutionrelative:carboncreditmarketplace.repositories.duynp\\repositories\\projectduynprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44AC851F-14D0-42AE-97AF-AA27804C4C1C}|CarbonCreditMarketplace.Repositories.DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.repositories.duynp\\entities\\userduynp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44AC851F-14D0-42AE-97AF-AA27804C4C1C}|CarbonCreditMarketplace.Repositories.DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP.csproj|solutionrelative:carboncreditmarketplace.repositories.duynp\\entities\\userduynp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.razors\\pages\\authentication\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|solutionrelative:carboncreditmarketplace.razors\\pages\\authentication\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{366EE9D5-917C-499C-8A36-83C71B47F42E}|CarbonCreditMarketplace.Services.DuyNP\\CarbonCreditMarketplace.Services.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.services.duynp\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{366EE9D5-917C-499C-8A36-83C71B47F42E}|CarbonCreditMarketplace.Services.DuyNP\\CarbonCreditMarketplace.Services.DuyNP.csproj|solutionrelative:carboncreditmarketplace.services.duynp\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{366EE9D5-917C-499C-8A36-83C71B47F42E}|CarbonCreditMarketplace.Services.DuyNP\\CarbonCreditMarketplace.Services.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.services.duynp\\services\\projectduynpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{366EE9D5-917C-499C-8A36-83C71B47F42E}|CarbonCreditMarketplace.Services.DuyNP\\CarbonCreditMarketplace.Services.DuyNP.csproj|solutionrelative:carboncreditmarketplace.services.duynp\\services\\projectduynpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44AC851F-14D0-42AE-97AF-AA27804C4C1C}|CarbonCreditMarketplace.Repositories.DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.repositories.duynp\\efpt.config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{44AC851F-14D0-42AE-97AF-AA27804C4C1C}|CarbonCreditMarketplace.Repositories.DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP.csproj|solutionrelative:carboncreditmarketplace.repositories.duynp\\efpt.config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44AC851F-14D0-42AE-97AF-AA27804C4C1C}|CarbonCreditMarketplace.Repositories.DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.repositories.duynp\\carboncreditmarketplace.repositories.duynp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{44AC851F-14D0-42AE-97AF-AA27804C4C1C}|CarbonCreditMarketplace.Repositories.DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP.csproj|solutionrelative:carboncreditmarketplace.repositories.duynp\\carboncreditmarketplace.repositories.duynp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.razors\\pages\\project\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|solutionrelative:carboncreditmarketplace.razors\\pages\\project\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.razors\\pages\\project\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|solutionrelative:carboncreditmarketplace.razors\\pages\\project\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44AC851F-14D0-42AE-97AF-AA27804C4C1C}|CarbonCreditMarketplace.Repositories.DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.repositories.duynp\\entities\\projectduynp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44AC851F-14D0-42AE-97AF-AA27804C4C1C}|CarbonCreditMarketplace.Repositories.DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP.csproj|solutionrelative:carboncreditmarketplace.repositories.duynp\\entities\\projectduynp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{366EE9D5-917C-499C-8A36-83C71B47F42E}|CarbonCreditMarketplace.Services.DuyNP\\CarbonCreditMarketplace.Services.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.services.duynp\\interfaces\\iprojectduynpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{366EE9D5-917C-499C-8A36-83C71B47F42E}|CarbonCreditMarketplace.Services.DuyNP\\CarbonCreditMarketplace.Services.DuyNP.csproj|solutionrelative:carboncreditmarketplace.services.duynp\\interfaces\\iprojectduynpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44AC851F-14D0-42AE-97AF-AA27804C4C1C}|CarbonCreditMarketplace.Repositories.DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.repositories.duynp\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44AC851F-14D0-42AE-97AF-AA27804C4C1C}|CarbonCreditMarketplace.Repositories.DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP.csproj|solutionrelative:carboncreditmarketplace.repositories.duynp\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44AC851F-14D0-42AE-97AF-AA27804C4C1C}|CarbonCreditMarketplace.Repositories.DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.repositories.duynp\\entities\\taskduynp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44AC851F-14D0-42AE-97AF-AA27804C4C1C}|CarbonCreditMarketplace.Repositories.DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP.csproj|solutionrelative:carboncreditmarketplace.repositories.duynp\\entities\\taskduynp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.razors\\pages\\project\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|solutionrelative:carboncreditmarketplace.razors\\pages\\project\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44AC851F-14D0-42AE-97AF-AA27804C4C1C}|CarbonCreditMarketplace.Repositories.DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.repositories.duynp\\dtos\\projectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44AC851F-14D0-42AE-97AF-AA27804C4C1C}|CarbonCreditMarketplace.Repositories.DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP.csproj|solutionrelative:carboncreditmarketplace.repositories.duynp\\dtos\\projectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.razors\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|solutionrelative:carboncreditmarketplace.razors\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.razors\\pages\\authentication\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|solutionrelative:carboncreditmarketplace.razors\\pages\\authentication\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.razors\\pages\\authentication\\forbidden.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|solutionrelative:carboncreditmarketplace.razors\\pages\\authentication\\forbidden.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.razors\\pages\\error.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|solutionrelative:carboncreditmarketplace.razors\\pages\\error.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.razors\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|solutionrelative:carboncreditmarketplace.razors\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.razors\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|solutionrelative:carboncreditmarketplace.razors\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.razors\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|solutionrelative:carboncreditmarketplace.razors\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44AC851F-14D0-42AE-97AF-AA27804C4C1C}|CarbonCreditMarketplace.Repositories.DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.repositories.duynp\\implementation\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44AC851F-14D0-42AE-97AF-AA27804C4C1C}|CarbonCreditMarketplace.Repositories.DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP.csproj|solutionrelative:carboncreditmarketplace.repositories.duynp\\implementation\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{366EE9D5-917C-499C-8A36-83C71B47F42E}|CarbonCreditMarketplace.Services.DuyNP\\CarbonCreditMarketplace.Services.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.services.duynp\\carboncreditmarketplace.services.duynp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{366EE9D5-917C-499C-8A36-83C71B47F42E}|CarbonCreditMarketplace.Services.DuyNP\\CarbonCreditMarketplace.Services.DuyNP.csproj|solutionrelative:carboncreditmarketplace.services.duynp\\carboncreditmarketplace.services.duynp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44AC851F-14D0-42AE-97AF-AA27804C4C1C}|CarbonCreditMarketplace.Repositories.DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.repositories.duynp\\data\\fa25_prn222_se1834_g1_carboncreditmarketplacecontexts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44AC851F-14D0-42AE-97AF-AA27804C4C1C}|CarbonCreditMarketplace.Repositories.DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP.csproj|solutionrelative:carboncreditmarketplace.repositories.duynp\\data\\fa25_prn222_se1834_g1_carboncreditmarketplacecontexts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.razors\\pages\\project\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|solutionrelative:carboncreditmarketplace.razors\\pages\\project\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.razors\\hubs\\carboncreditmarketplacehub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|solutionrelative:carboncreditmarketplace.razors\\hubs\\carboncreditmarketplacehub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.razors\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|solutionrelative:carboncreditmarketplace.razors\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.razors\\pages\\authentication\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|solutionrelative:carboncreditmarketplace.razors\\pages\\authentication\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.razors\\pages\\authentication\\forbidden.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|solutionrelative:carboncreditmarketplace.razors\\pages\\authentication\\forbidden.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|d:\\fpt\\prn222\\fa25_prn222_se1834_asm01_se184821_duynp\\carboncreditmarketplace.razors\\carboncreditmarketplace.razors.duynp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0662C9B0-85AD-4BE4-ABD6-2E2BA46A1C78}|CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj|solutionrelative:carboncreditmarketplace.razors\\carboncreditmarketplace.razors.duynp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CarbonCreditMarketplace.Repositories.DuyNP.csproj",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP.csproj",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Repositories.DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP.csproj",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP.csproj",
+              "RelativeToolTip": "CarbonCreditMarketplace.Repositories.DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-08T03:51:34.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\appsettings.json",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Razors\\appsettings.json",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\appsettings.json",
+              "RelativeToolTip": "CarbonCreditMarketplace.Razors\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-08T03:13:31.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Repositories.DuyNP\\Repositories\\UserRepository.cs",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "CarbonCreditMarketplace.Repositories.DuyNP\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAApwBEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T03:03:41.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Services.DuyNP\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Services.DuyNP\\Services\\UserService.cs",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Services.DuyNP\\Services\\UserService.cs",
+              "RelativeToolTip": "CarbonCreditMarketplace.Services.DuyNP\\Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T03:41:20.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Razors\\Pages\\Index.cshtml",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Pages\\Index.cshtml",
+              "RelativeToolTip": "CarbonCreditMarketplace.Razors\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T13:53:39.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProjectDuyNpRepository.cs",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP\\Repositories\\ProjectDuyNpRepository.cs",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Repositories.DuyNP\\Repositories\\ProjectDuyNpRepository.cs",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP\\Repositories\\ProjectDuyNpRepository.cs",
+              "RelativeToolTip": "CarbonCreditMarketplace.Repositories.DuyNP\\Repositories\\ProjectDuyNpRepository.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAQwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T03:06:38.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Pages\\Authentication\\Login.cshtml",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Razors\\Pages\\Authentication\\Login.cshtml",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Pages\\Authentication\\Login.cshtml",
+              "RelativeToolTip": "CarbonCreditMarketplace.Razors\\Pages\\Authentication\\Login.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T10:59:00.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Program.cs",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Razors\\Program.cs",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Program.cs",
+              "RelativeToolTip": "CarbonCreditMarketplace.Razors\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T03:34:44.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FA25_PRN222_SE1834_G1_CarbonCreditMarketplaceContext.cs",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP\\Data\\FA25_PRN222_SE1834_G1_CarbonCreditMarketplaceContext.cs",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Repositories.DuyNP\\Data\\FA25_PRN222_SE1834_G1_CarbonCreditMarketplaceContext.cs",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP\\Data\\FA25_PRN222_SE1834_G1_CarbonCreditMarketplaceContext.cs",
+              "RelativeToolTip": "CarbonCreditMarketplace.Repositories.DuyNP\\Data\\FA25_PRN222_SE1834_G1_CarbonCreditMarketplaceContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T13:23:35.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserDuyNp.cs",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP\\Entities\\UserDuyNp.cs",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Repositories.DuyNP\\Entities\\UserDuyNp.cs",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP\\Entities\\UserDuyNp.cs",
+              "RelativeToolTip": "CarbonCreditMarketplace.Repositories.DuyNP\\Entities\\UserDuyNp.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAmwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T02:15:49.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Services.DuyNP\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Services.DuyNP\\Interfaces\\IUserService.cs",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Services.DuyNP\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "CarbonCreditMarketplace.Services.DuyNP\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T15:55:53.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Pages\\Project\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Razors\\Pages\\Project\\Index.cshtml.cs",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Pages\\Project\\Index.cshtml.cs",
+              "RelativeToolTip": "CarbonCreditMarketplace.Razors\\Pages\\Project\\Index.cshtml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T14:22:38.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProjectDuyNpService.cs",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Services.DuyNP\\Services\\ProjectDuyNpService.cs",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Services.DuyNP\\Services\\ProjectDuyNpService.cs",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Services.DuyNP\\Services\\ProjectDuyNpService.cs",
+              "RelativeToolTip": "CarbonCreditMarketplace.Services.DuyNP\\Services\\ProjectDuyNpService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowDMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T03:44:46.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Pages\\Authentication\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Razors\\Pages\\Authentication\\Login.cshtml.cs",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Pages\\Authentication\\Login.cshtml.cs",
+              "RelativeToolTip": "CarbonCreditMarketplace.Razors\\Pages\\Authentication\\Login.cshtml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T11:00:27.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "efpt.config.json",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP\\efpt.config.json",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Repositories.DuyNP\\efpt.config.json",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP\\efpt.config.json",
+              "RelativeToolTip": "CarbonCreditMarketplace.Repositories.DuyNP\\efpt.config.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-08T13:24:09.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CarbonCreditMarketplaceHub.cs",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Hubs\\CarbonCreditMarketplaceHub.cs",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Razors\\Hubs\\CarbonCreditMarketplaceHub.cs",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Hubs\\CarbonCreditMarketplaceHub.cs",
+              "RelativeToolTip": "CarbonCreditMarketplace.Razors\\Hubs\\CarbonCreditMarketplaceHub.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAnwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T11:07:37.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Razors\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "CarbonCreditMarketplace.Razors\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-08T11:23:51.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Pages\\Project\\Index.cshtml",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Razors\\Pages\\Project\\Index.cshtml",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Pages\\Project\\Index.cshtml",
+              "RelativeToolTip": "CarbonCreditMarketplace.Razors\\Pages\\Project\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHoAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T14:22:33.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Pages\\Project\\Create.cshtml",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Razors\\Pages\\Project\\Create.cshtml",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Pages\\Project\\Create.cshtml",
+              "RelativeToolTip": "CarbonCreditMarketplace.Razors\\Pages\\Project\\Create.cshtml",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAEwGUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T11:35:37.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Pages\\Project\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Razors\\Pages\\Project\\Create.cshtml.cs",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Pages\\Project\\Create.cshtml.cs",
+              "RelativeToolTip": "CarbonCreditMarketplace.Razors\\Pages\\Project\\Create.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T11:40:01.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Pages\\Error.cshtml",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Razors\\Pages\\Error.cshtml",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Pages\\Error.cshtml",
+              "RelativeToolTip": "CarbonCreditMarketplace.Razors\\Pages\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T13:53:41.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Razors\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "CarbonCreditMarketplace.Razors\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T13:53:42.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Razors\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "CarbonCreditMarketplace.Razors\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T13:53:44.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Error.cshtml.cs",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Pages\\Error.cshtml.cs",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Razors\\Pages\\Error.cshtml.cs",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Pages\\Error.cshtml.cs",
+              "RelativeToolTip": "CarbonCreditMarketplace.Razors\\Pages\\Error.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T13:53:47.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IProjectDuyNpService.cs",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Services.DuyNP\\Interfaces\\IProjectDuyNpService.cs",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Services.DuyNP\\Interfaces\\IProjectDuyNpService.cs",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Services.DuyNP\\Interfaces\\IProjectDuyNpService.cs",
+              "RelativeToolTip": "CarbonCreditMarketplace.Services.DuyNP\\Interfaces\\IProjectDuyNpService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T03:43:16.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Logout.cshtml.cs",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Pages\\Authentication\\Logout.cshtml.cs",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Razors\\Pages\\Authentication\\Logout.cshtml.cs",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Pages\\Authentication\\Logout.cshtml.cs",
+              "RelativeToolTip": "CarbonCreditMarketplace.Razors\\Pages\\Authentication\\Logout.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T11:05:06.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Pages\\Authentication\\Logout.cshtml",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Razors\\Pages\\Authentication\\Logout.cshtml",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Pages\\Authentication\\Logout.cshtml",
+              "RelativeToolTip": "CarbonCreditMarketplace.Razors\\Pages\\Authentication\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T11:04:47.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Forbidden.cshtml",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Pages\\Authentication\\Forbidden.cshtml",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Razors\\Pages\\Authentication\\Forbidden.cshtml",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Pages\\Authentication\\Forbidden.cshtml",
+              "RelativeToolTip": "CarbonCreditMarketplace.Razors\\Pages\\Authentication\\Forbidden.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T10:59:28.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Forbidden.cshtml.cs",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Pages\\Authentication\\Forbidden.cshtml.cs",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Razors\\Pages\\Authentication\\Forbidden.cshtml.cs",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\Pages\\Authentication\\Forbidden.cshtml.cs",
+              "RelativeToolTip": "CarbonCreditMarketplace.Razors\\Pages\\Authentication\\Forbidden.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T11:04:06.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CarbonCreditMarketplace.Razors.DuyNP.csproj",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj",
+              "RelativeToolTip": "CarbonCreditMarketplace.Razors\\CarbonCreditMarketplace.Razors.DuyNP.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-08T10:56:43.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ProjectDTO.cs",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP\\DTOs\\ProjectDTO.cs",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Repositories.DuyNP\\DTOs\\ProjectDTO.cs",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP\\DTOs\\ProjectDTO.cs",
+              "RelativeToolTip": "CarbonCreditMarketplace.Repositories.DuyNP\\DTOs\\ProjectDTO.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T03:51:55.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProjectDuyNp.cs",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP\\Entities\\ProjectDuyNp.cs",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Repositories.DuyNP\\Entities\\ProjectDuyNp.cs",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP\\Entities\\ProjectDuyNp.cs",
+              "RelativeToolTip": "CarbonCreditMarketplace.Repositories.DuyNP\\Entities\\ProjectDuyNp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T02:47:42.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TaskDuyNp.cs",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP\\Entities\\TaskDuyNp.cs",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Repositories.DuyNP\\Entities\\TaskDuyNp.cs",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP\\Entities\\TaskDuyNp.cs",
+              "RelativeToolTip": "CarbonCreditMarketplace.Repositories.DuyNP\\Entities\\TaskDuyNp.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA4wCAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T02:49:37.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "FA25_PRN222_SE1834_G1_CarbonCreditMarketplaceContexts.cs",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP\\Data\\FA25_PRN222_SE1834_G1_CarbonCreditMarketplaceContexts.cs",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Repositories.DuyNP\\Data\\FA25_PRN222_SE1834_G1_CarbonCreditMarketplaceContexts.cs",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP\\Data\\FA25_PRN222_SE1834_G1_CarbonCreditMarketplaceContexts.cs",
+              "RelativeToolTip": "CarbonCreditMarketplace.Repositories.DuyNP\\Data\\FA25_PRN222_SE1834_G1_CarbonCreditMarketplaceContexts.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwCEAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T02:57:22.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CarbonCreditMarketplace.Services.DuyNP.csproj",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Services.DuyNP\\CarbonCreditMarketplace.Services.DuyNP.csproj",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Services.DuyNP\\CarbonCreditMarketplace.Services.DuyNP.csproj",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Services.DuyNP\\CarbonCreditMarketplace.Services.DuyNP.csproj",
+              "RelativeToolTip": "CarbonCreditMarketplace.Services.DuyNP\\CarbonCreditMarketplace.Services.DuyNP.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-08T03:27:05.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Role.cs",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP\\Entities\\Role.cs",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Repositories.DuyNP\\Entities\\Role.cs",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP\\Entities\\Role.cs",
+              "RelativeToolTip": "CarbonCreditMarketplace.Repositories.DuyNP\\Entities\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T03:01:23.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP\\Implementation\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "CarbonCreditMarketplace.Repositories.DuyNP\\Implementation\\GenericRepository.cs",
+              "ToolTip": "D:\\FPT\\PRN222\\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\\CarbonCreditMarketplace.Repositories.DuyNP\\Implementation\\GenericRepository.cs",
+              "RelativeToolTip": "CarbonCreditMarketplace.Repositories.DuyNP\\Implementation\\GenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T03:02:19.224Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

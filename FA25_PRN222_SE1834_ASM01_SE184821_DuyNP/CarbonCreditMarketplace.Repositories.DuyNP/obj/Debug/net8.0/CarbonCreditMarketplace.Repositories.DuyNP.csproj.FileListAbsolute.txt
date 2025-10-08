@@ -1,0 +1,14 @@
+D:\FPT\PRN222\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\CarbonCreditMarketplace.Repositories.DuyNP\obj\Debug\net8.0\CarbonCreditMarketplace.Repositories.DuyNP.csproj.AssemblyReference.cache
+D:\FPT\PRN222\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\CarbonCreditMarketplace.Repositories.DuyNP\obj\Debug\net8.0\CarbonCreditMarketplace.Repositories.DuyNP.GeneratedMSBuildEditorConfig.editorconfig
+D:\FPT\PRN222\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\CarbonCreditMarketplace.Repositories.DuyNP\obj\Debug\net8.0\CarbonCreditMarketplace.Repositories.DuyNP.AssemblyInfoInputs.cache
+D:\FPT\PRN222\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\CarbonCreditMarketplace.Repositories.DuyNP\obj\Debug\net8.0\CarbonCreditMarketplace.Repositories.DuyNP.AssemblyInfo.cs
+D:\FPT\PRN222\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\CarbonCreditMarketplace.Repositories.DuyNP\obj\Debug\net8.0\CarbonCreditMarketplace.Repositories.DuyNP.csproj.CoreCompileInputs.cache
+D:\FPT\PRN222\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\CarbonCreditMarketplace.Repositories.DuyNP\bin\Debug\net8.0\CarbonCreditMarketplace.Repositories.DuyNP.deps.json
+D:\FPT\PRN222\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\CarbonCreditMarketplace.Repositories.DuyNP\bin\Debug\net8.0\CarbonCreditMarketplace.Repositories.DuyNP.runtimeconfig.json
+D:\FPT\PRN222\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\CarbonCreditMarketplace.Repositories.DuyNP\bin\Debug\net8.0\CarbonCreditMarketplace.Repositories.DuyNP.dll
+D:\FPT\PRN222\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\CarbonCreditMarketplace.Repositories.DuyNP\bin\Debug\net8.0\CarbonCreditMarketplace.Repositories.DuyNP.pdb
+D:\FPT\PRN222\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\CarbonCreditMarketplace.Repositories.DuyNP\obj\Debug\net8.0\CarbonCreditMarketplace.Repositories.DuyNP.dll
+D:\FPT\PRN222\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\CarbonCreditMarketplace.Repositories.DuyNP\obj\Debug\net8.0\refint\CarbonCreditMarketplace.Repositories.DuyNP.dll
+D:\FPT\PRN222\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\CarbonCreditMarketplace.Repositories.DuyNP\obj\Debug\net8.0\CarbonCreditMarketplace.Repositories.DuyNP.pdb
+D:\FPT\PRN222\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\CarbonCreditMarketplace.Repositories.DuyNP\obj\Debug\net8.0\CarbonCreditMarketplace.Repositories.DuyNP.genruntimeconfig.cache
+D:\FPT\PRN222\FA25_PRN222_SE1834_ASM01_SE184821_DuyNP\CarbonCreditMarketplace.Repositories.DuyNP\obj\Debug\net8.0\ref\CarbonCreditMarketplace.Repositories.DuyNP.dll

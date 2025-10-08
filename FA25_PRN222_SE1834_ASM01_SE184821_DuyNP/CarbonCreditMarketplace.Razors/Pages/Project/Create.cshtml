@@ -1,0 +1,130 @@
+﻿@page
+@model CarbonCreditMarketplace.Razors.DuyNP.Pages.Project.CreateModel
+@{
+    ViewData["Title"] = "Create Project";
+}
+<div class="container mt-4">
+    <div class="card shadow-sm border-0">
+        <div class="card-header bg-primary text-white">
+            <h4 class="mb-0">Create New Project</h4>
+        </div>
+
+        <div class="card-body">
+            <form method="post">
+                <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label asp-for="ProjectDuyNp.ProjectCode" class="form-label">Project Code</label>
+                        <input asp-for="ProjectDuyNp.ProjectCode" class="form-control" />
+                        <span asp-validation-for="ProjectDuyNp.ProjectCode" class="text-danger"></span>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label asp-for="ProjectDuyNp.ProjectName" class="form-label">Project Name</label>
+                        <input asp-for="ProjectDuyNp.ProjectName" class="form-control" />
+                        <span asp-validation-for="ProjectDuyNp.ProjectName" class="text-danger"></span>
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="ProjectDuyNp.Description" class="form-label">Description</label>
+                    <textarea asp-for="ProjectDuyNp.Description" class="form-control" rows="3"></textarea>
+                    <span asp-validation-for="ProjectDuyNp.Description" class="text-danger"></span>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label asp-for="ProjectDuyNp.StartDate" class="form-label">Start Date</label>
+                        <input asp-for="ProjectDuyNp.StartDate" class="form-control" type="date" />
+                        <span asp-validation-for="ProjectDuyNp.StartDate" class="text-danger"></span>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label asp-for="ProjectDuyNp.EndDate" class="form-label">End Date</label>
+                        <input asp-for="ProjectDuyNp.EndDate" class="form-control" type="date" />
+                        <span asp-validation-for="ProjectDuyNp.EndDate" class="text-danger"></span>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label asp-for="ProjectDuyNp.Budget" class="form-label">Budget ($)</label>
+                        <input asp-for="ProjectDuyNp.Budget" class="form-control" type="number" step="0.01" />
+                        <span asp-validation-for="ProjectDuyNp.Budget" class="text-danger"></span>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label asp-for="ProjectDuyNp.Status" class="form-label">Status</label>
+                        <select asp-for="ProjectDuyNp.Status" class="form-select">
+                            <option value="">-- Select Status --</option>
+                            <option value="true">Active</option>
+                            <option value="false">Inactive</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="d-flex justify-content-between">
+                    <a asp-page="Index" class="btn btn-secondary">
+                        <i class="bi bi-arrow-left"></i> Back to List
+                    </a>
+                    <button type="submit" class="btn btn-success">
+                        <i class="bi bi-save"></i> Create
+                    </button>
+                </div>
+
+                <button id="btnHubCreate" class="btn btn-info mt-3">
+                    <i class="bi bi-broadcast"></i> Create via SignalR Hub
+                </button>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
+
+<script src="/js/signalr/dist/browser/signalr.js"></script>
+<script>
+    "use strict";
+
+    const connection = new signalR.HubConnectionBuilder().withUrl("/CarbonCreditMarketplaceHub").build();
+
+    connection.start()
+        .then(() => {
+            console.log(" Connected to SignalR Hub for ProjectDuyNp Create");
+
+            connection.on("Receiver_CreateProjectDuyNp", function (item) {
+                console.log(" New project created via SignalR:", item);
+            });
+
+            connection.on("Error", function (message) {
+                console.error(" Hub error:", message);
+            });
+        })
+        .catch(err => console.error("Connection error:", err.toString()));
+
+    document.getElementById("btnHubCreate").addEventListener("click", function (event) {
+        event.preventDefault();
+
+        const item = {
+            projectCode: document.getElementById("ProjectDuyNp_ProjectCode").value,
+            projectName: document.getElementById("ProjectDuyNp_ProjectName").value,
+            description: document.getElementById("ProjectDuyNp_Description").value,
+            startDate: document.getElementById("ProjectDuyNp_StartDate").value,
+            endDate: document.getElementById("ProjectDuyNp_EndDate").value,
+            status: document.getElementById("ProjectDuyNp_Status").value,
+            budget: document.getElementById("ProjectDuyNp_Budget").value
+        };
+
+        const jsonString = JSON.stringify(item);
+
+        connection.invoke("HubCreate_ProjectDuyNp", jsonString)
+            .then(() => {
+                alert("Project created successfully via SignalR!");
+                window.location.href = "/Projects";
+            })
+            .catch(err => console.error("SignalR invoke error:", err.toString()));
+    });
+</script>
+

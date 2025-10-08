@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "CarbonCreditMarketplace.Razors/1.0.0": {
+        "runtime": {
+          "CarbonCreditMarketplace.Razors.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CarbonCreditMarketplace.Razors/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
